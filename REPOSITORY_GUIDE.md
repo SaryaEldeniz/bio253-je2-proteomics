@@ -8,7 +8,7 @@ The group project lives in [Sarya_George/](Sarya_George/README.md). Open [Sarya_
 bio253-je2-proteomics/
 ├── README.md                    Start here
 ├── REPOSITORY_GUIDE.md           This guide
-├── course_starter/              Original course project and teaching material
+├── (repository root)            Course starter: R/, analyses/, scripts/, tests/, data/
 └── Sarya_George/
     ├── Sarya_George.Rproj        Open this for the group project
     ├── R/                       Shared reusable R functions
@@ -107,6 +107,6 @@ The earlier Step 7 volcano and the original Step 8/9 figures remain alongside th
 | [tests/](Sarya_George/tests/) | Parsing/data tests and focused checks. |
 | [00_shared/](Sarya_George/00_shared/README.md) | Installers, code/provenance indexes, original group README and repository progress. |
 | [90_archive/](Sarya_George/90_archive/README.md) | Earlier exploratory scripts retained with their original context. |
-| [course_starter/](course_starter/README.md) | Original teaching project: its own `R/`, `analyses/`, `scripts/`, `tests/`, data instructions and `.Rproj`. |
+| [repository root](README.md) | The course starter: `R/`, `analyses/`, `scripts/`, `tests/`, data instructions and `bio253-je2-proteomics.Rproj`. |
 
-Use the group project for the group results. Open `course_starter/bio253-je2-proteomics.Rproj` when working specifically through the original teaching notebooks. Its `analyses/01_explore_data.qmd`, `03_mutant_validation.qmd` and `04_phospho_two_roadmaps.qmd` remain available as course guidance.
+Use the group project for the group results. Open `bio253-je2-proteomics.Rproj` at the repository root when working through the original teaching notebooks. Its `analyses/01_explore_data.qmd`, `03_mutant_validation.qmd` and `04_phospho_two_roadmaps.qmd` remain available as course guidance.
